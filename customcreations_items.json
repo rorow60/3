@@ -1,0 +1,1255 @@
+{
+  "format_version": 2,
+  "items": {
+    "minecraft:netherite_sword": [
+      {
+        "type": "definition",
+        "model": "customcreations:forgotten_hero_sword",
+        "bedrock_identifier": "customcreations:forgotten_hero_sword",
+        "display_name": "Sword of the Forgotten Hero",
+        "bedrock_options": {
+          "icon": "customcreations.forgotten_hero_sword",
+          "display_handheld": true,
+          "creative_category": "equipment"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:dreaded_blade",
+        "bedrock_identifier": "customcreations:dreaded_blade",
+        "display_name": "Dreaded Blade",
+        "bedrock_options": {
+          "icon": "customcreations.dreaded_blade",
+          "display_handheld": true,
+          "creative_category": "equipment"
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:duskfang_sword",
+        "bedrock_identifier": "customcreations:duskfang_sword",
+        "display_name": "Duskfang Sword",
+        "bedrock_options": {
+          "icon": "customcreations.duskfang_sword",
+          "display_handheld": true,
+          "creative_category": "equipment"
+        }
+      }
+    ],
+    "minecraft:paper": [
+      {
+        "type": "definition",
+        "model": "customcreations:christmas_tree",
+        "bedrock_identifier": "customcreations:christmas_tree",
+        "display_name": "Christmas Tree",
+        "bedrock_options": {
+          "icon": "customcreations.christmas_tree",
+          "display_handheld": false,
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:christmas_presents",
+        "bedrock_identifier": "customcreations:christmas_presents",
+        "display_name": "Christmas Presents",
+        "bedrock_options": {
+          "icon": "customcreations.christmas_presents",
+          "display_handheld": false,
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:berry_bush",
+        "bedrock_identifier": "customcreations:berry_bush",
+        "display_name": "Berry Bush",
+        "bedrock_options": {
+          "icon": "customcreations.berry_bush",
+          "display_handheld": false,
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:berry_bush__breeze_0",
+        "bedrock_identifier": "customcreations:berry_bush__breeze_0",
+        "display_name": "Berry Bush",
+        "bedrock_options": {
+          "icon": "customcreations.berry_bush",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:berry_bush__breeze_1",
+        "bedrock_identifier": "customcreations:berry_bush__breeze_1",
+        "display_name": "Berry Bush",
+        "bedrock_options": {
+          "icon": "customcreations.berry_bush",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:berry_bush__breeze_2",
+        "bedrock_identifier": "customcreations:berry_bush__breeze_2",
+        "display_name": "Berry Bush",
+        "bedrock_options": {
+          "icon": "customcreations.berry_bush",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:berry_bush__breeze_3",
+        "bedrock_identifier": "customcreations:berry_bush__breeze_3",
+        "display_name": "Berry Bush",
+        "bedrock_options": {
+          "icon": "customcreations.berry_bush",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:berry_bush__breeze_4",
+        "bedrock_identifier": "customcreations:berry_bush__breeze_4",
+        "display_name": "Berry Bush",
+        "bedrock_options": {
+          "icon": "customcreations.berry_bush",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:berry_bush__breeze_5",
+        "bedrock_identifier": "customcreations:berry_bush__breeze_5",
+        "display_name": "Berry Bush",
+        "bedrock_options": {
+          "icon": "customcreations.berry_bush",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:berry_bush__rustle_0",
+        "bedrock_identifier": "customcreations:berry_bush__rustle_0",
+        "display_name": "Berry Bush",
+        "bedrock_options": {
+          "icon": "customcreations.berry_bush",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:berry_bush__rustle_1",
+        "bedrock_identifier": "customcreations:berry_bush__rustle_1",
+        "display_name": "Berry Bush",
+        "bedrock_options": {
+          "icon": "customcreations.berry_bush",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:berry_bush__rustle_2",
+        "bedrock_identifier": "customcreations:berry_bush__rustle_2",
+        "display_name": "Berry Bush",
+        "bedrock_options": {
+          "icon": "customcreations.berry_bush",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:berry_bush__rustle_3",
+        "bedrock_identifier": "customcreations:berry_bush__rustle_3",
+        "display_name": "Berry Bush",
+        "bedrock_options": {
+          "icon": "customcreations.berry_bush",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:berry_bush__rustle_4",
+        "bedrock_identifier": "customcreations:berry_bush__rustle_4",
+        "display_name": "Berry Bush",
+        "bedrock_options": {
+          "icon": "customcreations.berry_bush",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:berry_bush__rustle_5",
+        "bedrock_identifier": "customcreations:berry_bush__rustle_5",
+        "display_name": "Berry Bush",
+        "bedrock_options": {
+          "icon": "customcreations.berry_bush",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:apple_oak_tree",
+        "bedrock_identifier": "customcreations:apple_oak_tree",
+        "display_name": "Apple Oak Tree",
+        "bedrock_options": {
+          "icon": "customcreations.apple_oak_tree",
+          "display_handheld": false,
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:apple_oak_tree__sway_0",
+        "bedrock_identifier": "customcreations:apple_oak_tree__sway_0",
+        "display_name": "Apple Oak Tree",
+        "bedrock_options": {
+          "icon": "customcreations.apple_oak_tree",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:apple_oak_tree__sway_1",
+        "bedrock_identifier": "customcreations:apple_oak_tree__sway_1",
+        "display_name": "Apple Oak Tree",
+        "bedrock_options": {
+          "icon": "customcreations.apple_oak_tree",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:apple_oak_tree__sway_2",
+        "bedrock_identifier": "customcreations:apple_oak_tree__sway_2",
+        "display_name": "Apple Oak Tree",
+        "bedrock_options": {
+          "icon": "customcreations.apple_oak_tree",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:apple_oak_tree__sway_3",
+        "bedrock_identifier": "customcreations:apple_oak_tree__sway_3",
+        "display_name": "Apple Oak Tree",
+        "bedrock_options": {
+          "icon": "customcreations.apple_oak_tree",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:apple_oak_tree__sway_4",
+        "bedrock_identifier": "customcreations:apple_oak_tree__sway_4",
+        "display_name": "Apple Oak Tree",
+        "bedrock_options": {
+          "icon": "customcreations.apple_oak_tree",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:apple_oak_tree__sway_5",
+        "bedrock_identifier": "customcreations:apple_oak_tree__sway_5",
+        "display_name": "Apple Oak Tree",
+        "bedrock_options": {
+          "icon": "customcreations.apple_oak_tree",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:apple_oak_tree__shake_apples_0",
+        "bedrock_identifier": "customcreations:apple_oak_tree__shake_apples_0",
+        "display_name": "Apple Oak Tree",
+        "bedrock_options": {
+          "icon": "customcreations.apple_oak_tree",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:apple_oak_tree__shake_apples_1",
+        "bedrock_identifier": "customcreations:apple_oak_tree__shake_apples_1",
+        "display_name": "Apple Oak Tree",
+        "bedrock_options": {
+          "icon": "customcreations.apple_oak_tree",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:apple_oak_tree__shake_apples_2",
+        "bedrock_identifier": "customcreations:apple_oak_tree__shake_apples_2",
+        "display_name": "Apple Oak Tree",
+        "bedrock_options": {
+          "icon": "customcreations.apple_oak_tree",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:apple_oak_tree__shake_apples_3",
+        "bedrock_identifier": "customcreations:apple_oak_tree__shake_apples_3",
+        "display_name": "Apple Oak Tree",
+        "bedrock_options": {
+          "icon": "customcreations.apple_oak_tree",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:apple_oak_tree__shake_apples_4",
+        "bedrock_identifier": "customcreations:apple_oak_tree__shake_apples_4",
+        "display_name": "Apple Oak Tree",
+        "bedrock_options": {
+          "icon": "customcreations.apple_oak_tree",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:apple_oak_tree__shake_apples_5",
+        "bedrock_identifier": "customcreations:apple_oak_tree__shake_apples_5",
+        "display_name": "Apple Oak Tree",
+        "bedrock_options": {
+          "icon": "customcreations.apple_oak_tree",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:penguin_pet",
+        "bedrock_identifier": "customcreations:penguin_pet",
+        "display_name": "Penguin Pet",
+        "bedrock_options": {
+          "icon": "customcreations.penguin_pet",
+          "display_handheld": false,
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:penguin_pet__idle_0",
+        "bedrock_identifier": "customcreations:penguin_pet__idle_0",
+        "display_name": "Penguin Pet",
+        "bedrock_options": {
+          "icon": "customcreations.penguin_pet",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:penguin_pet__idle_1",
+        "bedrock_identifier": "customcreations:penguin_pet__idle_1",
+        "display_name": "Penguin Pet",
+        "bedrock_options": {
+          "icon": "customcreations.penguin_pet",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:penguin_pet__idle_2",
+        "bedrock_identifier": "customcreations:penguin_pet__idle_2",
+        "display_name": "Penguin Pet",
+        "bedrock_options": {
+          "icon": "customcreations.penguin_pet",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:penguin_pet__idle_3",
+        "bedrock_identifier": "customcreations:penguin_pet__idle_3",
+        "display_name": "Penguin Pet",
+        "bedrock_options": {
+          "icon": "customcreations.penguin_pet",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:penguin_pet__idle_4",
+        "bedrock_identifier": "customcreations:penguin_pet__idle_4",
+        "display_name": "Penguin Pet",
+        "bedrock_options": {
+          "icon": "customcreations.penguin_pet",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:penguin_pet__idle_5",
+        "bedrock_identifier": "customcreations:penguin_pet__idle_5",
+        "display_name": "Penguin Pet",
+        "bedrock_options": {
+          "icon": "customcreations.penguin_pet",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:penguin_pet__walk_0",
+        "bedrock_identifier": "customcreations:penguin_pet__walk_0",
+        "display_name": "Penguin Pet",
+        "bedrock_options": {
+          "icon": "customcreations.penguin_pet",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:penguin_pet__walk_1",
+        "bedrock_identifier": "customcreations:penguin_pet__walk_1",
+        "display_name": "Penguin Pet",
+        "bedrock_options": {
+          "icon": "customcreations.penguin_pet",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:penguin_pet__walk_2",
+        "bedrock_identifier": "customcreations:penguin_pet__walk_2",
+        "display_name": "Penguin Pet",
+        "bedrock_options": {
+          "icon": "customcreations.penguin_pet",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:penguin_pet__walk_3",
+        "bedrock_identifier": "customcreations:penguin_pet__walk_3",
+        "display_name": "Penguin Pet",
+        "bedrock_options": {
+          "icon": "customcreations.penguin_pet",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:fox_pet",
+        "bedrock_identifier": "customcreations:fox_pet",
+        "display_name": "Fox Pet",
+        "bedrock_options": {
+          "icon": "customcreations.fox_pet",
+          "display_handheld": false,
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:fox_pet__idle_0",
+        "bedrock_identifier": "customcreations:fox_pet__idle_0",
+        "display_name": "Fox Pet",
+        "bedrock_options": {
+          "icon": "customcreations.fox_pet",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:fox_pet__idle_1",
+        "bedrock_identifier": "customcreations:fox_pet__idle_1",
+        "display_name": "Fox Pet",
+        "bedrock_options": {
+          "icon": "customcreations.fox_pet",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:fox_pet__idle_2",
+        "bedrock_identifier": "customcreations:fox_pet__idle_2",
+        "display_name": "Fox Pet",
+        "bedrock_options": {
+          "icon": "customcreations.fox_pet",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:fox_pet__idle_3",
+        "bedrock_identifier": "customcreations:fox_pet__idle_3",
+        "display_name": "Fox Pet",
+        "bedrock_options": {
+          "icon": "customcreations.fox_pet",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:fox_pet__idle_4",
+        "bedrock_identifier": "customcreations:fox_pet__idle_4",
+        "display_name": "Fox Pet",
+        "bedrock_options": {
+          "icon": "customcreations.fox_pet",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:fox_pet__idle_5",
+        "bedrock_identifier": "customcreations:fox_pet__idle_5",
+        "display_name": "Fox Pet",
+        "bedrock_options": {
+          "icon": "customcreations.fox_pet",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:fox_pet__walk_0",
+        "bedrock_identifier": "customcreations:fox_pet__walk_0",
+        "display_name": "Fox Pet",
+        "bedrock_options": {
+          "icon": "customcreations.fox_pet",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:fox_pet__walk_1",
+        "bedrock_identifier": "customcreations:fox_pet__walk_1",
+        "display_name": "Fox Pet",
+        "bedrock_options": {
+          "icon": "customcreations.fox_pet",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:fox_pet__walk_2",
+        "bedrock_identifier": "customcreations:fox_pet__walk_2",
+        "display_name": "Fox Pet",
+        "bedrock_options": {
+          "icon": "customcreations.fox_pet",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:fox_pet__walk_3",
+        "bedrock_identifier": "customcreations:fox_pet__walk_3",
+        "display_name": "Fox Pet",
+        "bedrock_options": {
+          "icon": "customcreations.fox_pet",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:cupcake_pet",
+        "bedrock_identifier": "customcreations:cupcake_pet",
+        "display_name": "Cupcake Pet",
+        "bedrock_options": {
+          "icon": "customcreations.cupcake_pet",
+          "display_handheld": false,
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:cupcake_pet__idle_0",
+        "bedrock_identifier": "customcreations:cupcake_pet__idle_0",
+        "display_name": "Cupcake Pet",
+        "bedrock_options": {
+          "icon": "customcreations.cupcake_pet",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:cupcake_pet__idle_1",
+        "bedrock_identifier": "customcreations:cupcake_pet__idle_1",
+        "display_name": "Cupcake Pet",
+        "bedrock_options": {
+          "icon": "customcreations.cupcake_pet",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:cupcake_pet__idle_2",
+        "bedrock_identifier": "customcreations:cupcake_pet__idle_2",
+        "display_name": "Cupcake Pet",
+        "bedrock_options": {
+          "icon": "customcreations.cupcake_pet",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:cupcake_pet__idle_3",
+        "bedrock_identifier": "customcreations:cupcake_pet__idle_3",
+        "display_name": "Cupcake Pet",
+        "bedrock_options": {
+          "icon": "customcreations.cupcake_pet",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:cupcake_pet__idle_4",
+        "bedrock_identifier": "customcreations:cupcake_pet__idle_4",
+        "display_name": "Cupcake Pet",
+        "bedrock_options": {
+          "icon": "customcreations.cupcake_pet",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:cupcake_pet__idle_5",
+        "bedrock_identifier": "customcreations:cupcake_pet__idle_5",
+        "display_name": "Cupcake Pet",
+        "bedrock_options": {
+          "icon": "customcreations.cupcake_pet",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:cupcake_pet__walk_0",
+        "bedrock_identifier": "customcreations:cupcake_pet__walk_0",
+        "display_name": "Cupcake Pet",
+        "bedrock_options": {
+          "icon": "customcreations.cupcake_pet",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:cupcake_pet__walk_1",
+        "bedrock_identifier": "customcreations:cupcake_pet__walk_1",
+        "display_name": "Cupcake Pet",
+        "bedrock_options": {
+          "icon": "customcreations.cupcake_pet",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:cupcake_pet__walk_2",
+        "bedrock_identifier": "customcreations:cupcake_pet__walk_2",
+        "display_name": "Cupcake Pet",
+        "bedrock_options": {
+          "icon": "customcreations.cupcake_pet",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:cupcake_pet__walk_3",
+        "bedrock_identifier": "customcreations:cupcake_pet__walk_3",
+        "display_name": "Cupcake Pet",
+        "bedrock_options": {
+          "icon": "customcreations.cupcake_pet",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:big_dark_chest",
+        "bedrock_identifier": "customcreations:big_dark_chest",
+        "display_name": "Big Dark Chest",
+        "bedrock_options": {
+          "icon": "customcreations.big_dark_chest",
+          "display_handheld": false,
+          "creative_category": "items"
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:big_dark_chest__chest_0",
+        "bedrock_identifier": "customcreations:big_dark_chest__chest_0",
+        "display_name": "Big Dark Chest",
+        "bedrock_options": {
+          "icon": "customcreations.big_dark_chest",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:big_dark_chest__chest_1",
+        "bedrock_identifier": "customcreations:big_dark_chest__chest_1",
+        "display_name": "Big Dark Chest",
+        "bedrock_options": {
+          "icon": "customcreations.big_dark_chest",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:big_dark_chest__chest_2",
+        "bedrock_identifier": "customcreations:big_dark_chest__chest_2",
+        "display_name": "Big Dark Chest",
+        "bedrock_options": {
+          "icon": "customcreations.big_dark_chest",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:big_dark_chest__chest_3",
+        "bedrock_identifier": "customcreations:big_dark_chest__chest_3",
+        "display_name": "Big Dark Chest",
+        "bedrock_options": {
+          "icon": "customcreations.big_dark_chest",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:big_dark_chest__chest_4",
+        "bedrock_identifier": "customcreations:big_dark_chest__chest_4",
+        "display_name": "Big Dark Chest",
+        "bedrock_options": {
+          "icon": "customcreations.big_dark_chest",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      },
+      {
+        "type": "definition",
+        "model": "customcreations:big_dark_chest__chest_5",
+        "bedrock_identifier": "customcreations:big_dark_chest__chest_5",
+        "display_name": "Big Dark Chest",
+        "bedrock_options": {
+          "icon": "customcreations.big_dark_chest",
+          "display_handheld": false
+        },
+        "components": {
+          "minecraft:equippable": {
+            "slot": "head"
+          },
+          "minecraft:max_stack_size": 1
+        }
+      }
+    ],
+    "minecraft:fishing_rod": [
+      {
+        "type": "definition",
+        "model": "customcreations:abyss_angler",
+        "bedrock_identifier": "customcreations:abyss_angler",
+        "display_name": "Abyss Angler",
+        "bedrock_options": {
+          "icon": "customcreations.abyss_angler",
+          "display_handheld": true,
+          "creative_category": "equipment"
+        }
+      }
+    ],
+    "minecraft:netherite_axe": [
+      {
+        "type": "definition",
+        "model": "customcreations:grimhew_axe",
+        "bedrock_identifier": "customcreations:grimhew_axe",
+        "display_name": "Grimhew Axe",
+        "bedrock_options": {
+          "icon": "customcreations.grimhew_axe",
+          "display_handheld": true,
+          "creative_category": "equipment"
+        }
+      }
+    ],
+    "minecraft:netherite_pickaxe": [
+      {
+        "type": "definition",
+        "model": "customcreations:gravedigger_pickaxe",
+        "bedrock_identifier": "customcreations:gravedigger_pickaxe",
+        "display_name": "Gravedigger Pickaxe",
+        "bedrock_options": {
+          "icon": "customcreations.gravedigger_pickaxe",
+          "display_handheld": true,
+          "creative_category": "equipment"
+        }
+      }
+    ],
+    "minecraft:netherite_shovel": [
+      {
+        "type": "definition",
+        "model": "customcreations:cryptspade",
+        "bedrock_identifier": "customcreations:cryptspade",
+        "display_name": "Cryptspade",
+        "bedrock_options": {
+          "icon": "customcreations.cryptspade",
+          "display_handheld": true,
+          "creative_category": "equipment"
+        }
+      }
+    ],
+    "minecraft:netherite_hoe": [
+      {
+        "type": "definition",
+        "model": "customcreations:withering_hoe",
+        "bedrock_identifier": "customcreations:withering_hoe",
+        "display_name": "Withering Hoe",
+        "bedrock_options": {
+          "icon": "customcreations.withering_hoe",
+          "display_handheld": true,
+          "creative_category": "equipment"
+        }
+      }
+    ],
+    "minecraft:netherite_spear": [
+      {
+        "type": "definition",
+        "model": "customcreations:voidpiercer_spear",
+        "bedrock_identifier": "customcreations:voidpiercer_spear",
+        "display_name": "Voidpiercer Spear",
+        "bedrock_options": {
+          "icon": "customcreations.voidpiercer_spear",
+          "display_handheld": true,
+          "creative_category": "equipment"
+        }
+      }
+    ],
+    "minecraft:mace": [
+      {
+        "type": "definition",
+        "model": "customcreations:gravebell_mace",
+        "bedrock_identifier": "customcreations:gravebell_mace",
+        "display_name": "Gravebell Mace",
+        "bedrock_options": {
+          "icon": "customcreations.gravebell_mace",
+          "display_handheld": true,
+          "creative_category": "equipment"
+        }
+      }
+    ],
+    "minecraft:bow": [
+      {
+        "type": "definition",
+        "model": "customcreations:nightfall_bow",
+        "bedrock_identifier": "customcreations:nightfall_bow",
+        "display_name": "Nightfall Bow",
+        "bedrock_options": {
+          "icon": "customcreations.nightfall_bow",
+          "display_handheld": true,
+          "creative_category": "equipment"
+        }
+      }
+    ],
+    "minecraft:crossbow": [
+      {
+        "type": "definition",
+        "model": "customcreations:dreadbolt_crossbow",
+        "bedrock_identifier": "customcreations:dreadbolt_crossbow",
+        "display_name": "Dreadbolt Crossbow",
+        "bedrock_options": {
+          "icon": "customcreations.dreadbolt_crossbow",
+          "display_handheld": true,
+          "creative_category": "equipment"
+        }
+      }
+    ]
+  }
+}

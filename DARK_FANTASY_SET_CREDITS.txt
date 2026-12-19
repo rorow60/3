@@ -1,0 +1,51 @@
+Dark Fantasy Set
+by @yair
+
+9 models included:
+
+  dreadbolt-crossbow.bbmodel
+    Dreadbolt Crossbow
+    License: CC BY
+      Use it for anything, even commercially, as long as you credit the creator.
+
+  nightfall-bow.bbmodel
+    Nightfall Bow
+    License: CC BY
+      Use it for anything, even commercially, as long as you credit the creator.
+
+  voidpiercer-spear.bbmodel
+    Voidpiercer Spear
+    License: CC BY
+      Use it for anything, even commercially, as long as you credit the creator.
+
+  gravebell-mace.bbmodel
+    Gravebell Mace
+    License: CC BY
+      Use it for anything, even commercially, as long as you credit the creator.
+
+  withering-hoe.bbmodel
+    Withering Hoe
+    License: CC BY
+      Use it for anything, even commercially, as long as you credit the creator.
+
+  cryptspade.bbmodel
+    Cryptspade
+    License: CC BY
+      Use it for anything, even commercially, as long as you credit the creator.
+
+  gravedigger-pickaxe.bbmodel
+    Gravedigger Pickaxe
+    License: CC BY
+      Use it for anything, even commercially, as long as you credit the creator.
+
+  grimhew-axe.bbmodel
+    Grimhew Axe
+    License: CC BY
+      Use it for anything, even commercially, as long as you credit the creator.
+
+  duskfang-sword.bbmodel
+    Duskfang Sword
+    License: CC BY
+      Use it for anything, even commercially, as long as you credit the creator.
+
+Downloaded from Blockbench Workshop.

@@ -1,0 +1,50 @@
+name: BubulleSMP
+version: '1.0.1'
+main: dev.customcreations.CustomCreationsPlugin
+api-version: '26.3'
+description: Bubulle SMP - modeles 3D animes, quetes, coffre, boutique, hotel des ventes, scoreboard (Java + Geyser)
+loadbefore: [Geyser-Spigot]
+softdepend: [floodgate]
+commands:
+  cc:
+    description: Gestion des creations personnalisees
+    usage: /cc <give|list|menu|config|reload>
+    aliases: [customcreations]
+  quete:
+    description: Quetes (cle du coffre sombre)
+    aliases: [quest, quetes]
+  spawn:
+    description: Se teleporter au spawn
+  setspawn:
+    description: Definir le spawn (admin)
+  set:
+    description: /set spawn (admin)
+  shop:
+    description: Acheter des objets
+  sell:
+    description: Vendre des objets au serveur
+  ah:
+    description: Hotel des ventes (/ah sell <prix>)
+    aliases: [auction]
+  balance:
+    description: Voir son argent
+    aliases: [bal, money]
+  pay:
+    description: Envoyer de l'argent
+  eco:
+    description: Gerer l'argent (admin)
+  etiquette:
+    description: Ecrire du texte flottant lisible par tous
+    aliases: [label]
+  opconfig:
+    description: Interface de configuration (admin)
+permissions:
+  customcreations.admin:
+    description: Commandes admin
+    default: op
+  customcreations.label:
+    description: Poser des etiquettes (/etiquette)
+    default: op
+  customcreations.place:
+    description: Poser les decors
+    default: true

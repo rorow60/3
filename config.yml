@@ -1,0 +1,125 @@
+# --- Resource pack Java (modeles 3D + textures) ------------------------------------
+# Envoye AUTOMATIQUEMENT a chaque joueur Java a sa connexion, aucune commande.
+resource-pack:
+  # auto      : le plugin sert lui-meme le pack (recommande). Il faut ouvrir UN port TCP
+  #             (par defaut : port du serveur + 1) dans ton panel, section Allocations/Reseau.
+  # external  : tu heberges customcreations-java.zip toi-meme et tu donnes l'URL directe ci-dessous.
+  # none      : rien n'est envoye.
+  mode: auto
+  url: ""
+  self-host:
+    port: 0               # 0 = port du serveur + 1
+    public-host: ""       # vide = detection automatique de l'IP publique
+  sha1: ""                # optionnel (calcule automatiquement depuis le zip embarque)
+  force: false            # true = les joueurs doivent accepter le pack pour jouer
+  prompt: "Bubulle SMP : modeles 3D et textures"
+
+# --- Geyser -----------------------------------------------------------------
+geyser:
+  # Copie le pack Bedrock + les mappings v2 dans plugins/Geyser-Spigot/ au demarrage.
+  # (Geyser lit ces fichiers au demarrage : redemarre le serveur apres un changement.)
+  export: true
+
+# --- Gameplay ----------------------------------------------------------------
+placement:
+  allow-anyone-to-break: false   # sinon : proprietaire ou permission customcreations.admin
+pets:
+  follow-stop-distance: 2.5
+  teleport-distance: 24
+
+# --- Crafts en survie ---------------------------------------------------------
+# shape = grille 3x3 (espace = vide), ingredients = lettre -> materiau Minecraft.
+# Mets enabled: false pour tout desactiver, puis /cc reload (ou redemarre).
+recipes:
+  enabled: true
+  penguin_pet:
+    shape: ["IFI", "ISI", " S "]
+    ingredients: {I: INK_SAC, F: COD, S: SNOW_BLOCK}
+  christmas_tree:
+    shape: [" G ", "LLL", "LSL"]
+    ingredients: {G: GLOWSTONE_DUST, L: SPRUCE_LEAVES, S: SPRUCE_LOG}
+  christmas_presents:
+    shape: ["PRP", "PCP", "PPP"]
+    ingredients: {P: PAPER, R: RED_DYE, C: CHEST}
+  berry_bush:
+    shape: ["BBB", "LLL", " S "]
+    ingredients: {B: SWEET_BERRIES, L: OAK_LEAVES, S: STICK}
+  apple_oak_tree:
+    shape: ["AAA", "LLL", " O "]
+    ingredients: {A: APPLE, L: OAK_LEAVES, O: OAK_LOG}
+  forgotten_hero_sword:
+    shape: [" D ", "DND", " S "]
+    ingredients: {D: DIAMOND, N: NETHERITE_INGOT, S: STICK}
+  dreaded_blade:
+    shape: [" N ", "NEN", " B "]
+    ingredients: {N: NETHERITE_INGOT, E: ECHO_SHARD, B: BLAZE_ROD}
+
+# --- Argent / boutique -------------------------------------------------------
+economy:
+  start-balance: 100
+  symbol: "$"
+ah:
+  max-listings: 10
+
+# --- Outils et canne ---------------------------------------------------------
+tools:
+  area-3x3: true        # pioche, hache, pelle, houe : zone 3x3 (accroupi = 1 bloc)
+rod:
+  multiplier: 3         # Abyss Angler : nombre d'objets peches a chaque prise
+
+# --- Scoreboard (modifiable avec /opconfig) -----------------------------------
+scoreboard:
+  enabled: true
+  title: "&d&lBubulle SMP"
+  lines:
+    - "&7Joueur : &f%player%"
+    - "&7Argent : &e%balance%"
+    - "&7En ligne : &a%online%"
+    - "&7Quete : &d%quest%"
+
+# --- Quetes -> cle -> Big Dark Chest -------------------------------------------
+quests:
+  zombies: {name: "Chasseur de zombies", type: KILL, target: ZOMBIE, amount: 15}
+  skeletons: {name: "Briseur d'os", type: KILL, target: SKELETON, amount: 12}
+  creepers: {name: "Artificier", type: KILL, target: CREEPER, amount: 8}
+  spiders: {name: "Tueur d'araignees", type: KILL, target: SPIDER, amount: 10}
+  stone: {name: "Mineur", type: MINE, target: STONE, amount: 100}
+  logs: {name: "Bucheron", type: MINE, target: OAK_LOG, amount: 40}
+  fish: {name: "Pecheur", type: FISH, target: ANY, amount: 8}
+
+chest:
+  rolls: 2              # objets par cle
+  money-min: 100
+  money-max: 500
+  loot:                 # id : poids (plus grand = plus frequent)
+    forgotten_hero_sword: 4
+    dreaded_blade: 4
+    duskfang_sword: 4
+    voidpiercer_spear: 4
+    gravebell_mace: 4
+    nightfall_bow: 4
+    dreadbolt_crossbow: 4
+    grimhew_axe: 3
+    gravedigger_pickaxe: 3
+    cryptspade: 3
+    withering_hoe: 3
+    abyss_angler: 3
+    penguin_pet: 8
+    fox_pet: 8
+    cupcake_pet: 8
+    christmas_tree: 10
+    christmas_presents: 10
+    berry_bush: 10
+    apple_oak_tree: 10
+
+# --- Animations (images cles pre-calculees depuis Blockbench) -----------------
+animations:
+  enabled: true
+  view-distance: 48     # n'anime que si un joueur est a moins de X blocs
+
+# --- Etiquettes (/etiquette) -------------------------------------------------
+labels:
+  allow-all-players: false   # true = tous les joueurs peuvent poser des etiquettes
+  max-length: 120
+  max-per-player: 20
+  y-offset: -0.4             # ajuste la hauteur du texte si besoin
